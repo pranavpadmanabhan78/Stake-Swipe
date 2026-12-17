@@ -1,0 +1,3 @@
+Its a fun game
+Swipe the colors left or right diection
+Thats all,no rules etc......
